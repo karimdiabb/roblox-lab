@@ -1,0 +1,4 @@
+# Tool versions for this project, installed with Rokit: https://github.com/rojo-rbx/rokit
+
+[tools]
+rojo = "rojo-rbx/rojo@7.8.1"
