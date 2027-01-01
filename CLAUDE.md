@@ -22,5 +22,5 @@ Luau in strict mode, Roblox Studio on Windows, Rojo 7.8.1 through Rokit, and Stu
 - Station files share one name in `src/server/Stations`, `src/client/Stations` and `src/shared/Stations`.
 
 ## Teaching
-- Follow the six steps under "How you learn" in `SPEC.md` for every feature. The user has never used Studio before.
+- Follow the six steps under "How you learn" in `SPEC.md` for every feature. Teach at the level of a software engineer who is new to Roblox: skip general programming, go into engine specifics, trade-offs and failure cases.
 - Only tick off a feature when it works and the user says that they understand it.
