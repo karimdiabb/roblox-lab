@@ -13,7 +13,7 @@ Luau in strict mode, Roblox Studio on Windows, Rojo 7.8.1 through Rokit, and Stu
 ## Working in Studio
 - Call `list_roblox_studios` first and only touch the place **Roblox Lab** (placeId 108008728010270). Stop if another place is open instead.
 - Before writing Roblox code, check `get_best_practices` and the skills in Studio. They are newer than `.claude/skills`, so they win when the two disagree.
-- Code is edited in `src/`, never in Studio, because Rojo overwrites it. The map is edited in Studio, never in Rojo.
+- Code is edited in `src/`, never in Studio, because sync goes one way and Rojo overwrites it. Switching branches while Rojo runs also changes the code in Studio. The map is edited in Studio, never in Rojo.
 - After a change, playtest it and read the console before saying that it works. Save the place when a map change is finished.
 
 ## Conventions
