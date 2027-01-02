@@ -1,2 +1,6 @@
 --!strict
-print("Hello world, from client!")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local greet = require(ReplicatedStorage.Shared.Greeting)
+
+print(greet("client"))
