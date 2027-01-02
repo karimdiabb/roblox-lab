@@ -14,13 +14,14 @@ The assistant does most of the building. You learn by seeing why, looking inside
 
 1. **Before:** a short explanation of the idea, why games use it, and which choices there are. You make the choices that matter.
 2. **Build:** the feature is built and tested for you.
-3. **Tour:** you open it in Studio and are shown where each part lives and what it does. Then the code: why it is built this way, what the quick beginner version looks like, and where that one goes wrong.
+3. **Tour:** you open it in Studio and are shown where each part lives and what it does. Then the code: why it is built this way, what the common quick version looks like, and where that one goes wrong.
 4. **Your turn:** you change one or two things yourself, with guidance, and see what happens. Breaking it is fine.
 5. **Check:** you explain in your own words how it works, and ask whatever is still unclear.
 6. **Lesson note:** a one-page summary is saved in `docs/lessons/`, so you can look it up later.
 
 Rules for the explanations:
-- Plain language that assumes no Roblox or Luau knowledge. New words are explained once and added to `docs/glossary.md`.
+- Written for a software engineer who is new to Roblox. General programming is assumed; engine and Luau specifics, trade-offs and failure cases are explained, with comparisons to known ideas where they help.
+- New Roblox words are explained once and added to `docs/glossary.md`.
 - One new idea at a time, with the real code or object next to it.
 - A feature is ticked off only when it works **and** you say you understand it.
 
@@ -44,7 +45,7 @@ Rules for the explanations:
 
 ### Code design, at a professional level
 
-The code is written the way an experienced team would, and these are the ideas you learn to recognise and judge:
+The code is written the way an experienced team would, and the focus is on how these ideas work out in Roblox:
 
 - **Clear jobs:** each module does one thing, and you can tell from its name what that is.
 - **Clear boundaries:** server, client and shared code only talk through a few defined, typed messages.
@@ -108,7 +109,7 @@ docs/
 ## Features
 
 ### Foundation
-- [ ] **1. Studio connection.** Done when a part is placed in the open world from the sandbox and a screenshot of it comes back.
+- [x] **1. Studio connection.** Done when a part is placed in the open world from the sandbox and a screenshot of it comes back.
 - [ ] **2. Code sync.** Done when changing a file in this folder changes the script in Studio.
 - [ ] **3. World and station loader.** First you pick the look of the world and its menus from two or three different directions, so everything after this is built in that look. Done when the look is chosen, a playtest starts on the plaza, a sample station loads by itself, a station can be switched off and on again, and a deliberately broken station does not stop the others.
 - [ ] **4. Automatic checks.** Done when a pull request with a formatting mistake, a wrong type or a failing test is flagged on GitHub before you merge it.
